@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Union | Página Inicial</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <button class="hamburger" id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="centered-header">
+        <nav class="menu" aria-label="Navegação principal">
+          <a href="#sobre">SOBRE</a>
+          <span class="divider" aria-hidden="true"></span>
+          <a href="#plantacao" data-i18n="servicos">PLANTAÇÃO</a>
+          <span class="divider" aria-hidden="true"></span>
+          <a href="#contato" data-i18n="contate">CONTATE-NOS</a>
+        </nav>
+      </div>
+      <div class="actions">
+        <div class="lang-flags" aria-label="Selecionar idioma">
+          <button class="lang-flag" data-lang="pt" aria-label="Português">
+            <img src="brasil.png" alt="Português" width="20" height="20" />
+          </button>
+          <button class="lang-flag" data-lang="en" aria-label="English">
+            <img src="canada.png" alt="English" width="20" height="20" />
+          </button>
+          <button class="lang-flag" data-lang="es" aria-label="Español">
+            <img src="espanha.png" alt="Español" width="20" height="20" />
+          </button>
+          <button class="lang-flag" data-lang="zh" aria-label="日本語">
+            <img src="japan.png" alt="日本語" width="20" height="20" />
+          </button>
+        </div>
+      </div>
+    </header>
+    
+
+    <main class="hero">
+      <video class="hero-video" src="2675509-hd_1920_1080_24fps.mp4" autoplay muted playsinline loop aria-hidden="true" tabindex="-1"></video>
+      <div class="overlay"></div>
+      
+      <section class="centered">
+        <h1 class="hero-title">Qualidade da terra no paladar</h1>
+        <p class="hero-subtitle">Unimos tradição e inovação para entregar excelência em cada colheita.</p>
+        <button id="cta-order" class="cta-btn" aria-haspopup="dialog" aria-controls="order-modal">Peça já!</button>
+      </section>
+    </main>
+
+    <!-- Overlay e Menu Móvel -->
+    <div class="menu-overlay" id="menu-overlay" aria-hidden="true" hidden></div>
+    <nav class="mobile-menu" id="mobile-menu" aria-hidden="true" hidden role="navigation">
+      <div class="lang-flags-mobile" aria-label="Selecionar idioma">
+        <button class="lang-flag" data-lang="pt" aria-label="Português">
+          <img src="brasil.png" alt="Português" width="22" height="22" />
+        </button>
+        <button class="lang-flag" data-lang="en" aria-label="English">
+          <img src="canada.png" alt="English" width="22" height="22" />
+        </button>
+        <button class="lang-flag" data-lang="es" aria-label="Español">
+          <img src="espanha.png" alt="Español" width="22" height="22" />
+        </button>
+        <button class="lang-flag" data-lang="zh" aria-label="日本語">
+          <img src="japan.png" alt="日本語" width="22" height="22" />
+        </button>
+      </div>
+      <div class="lang-submenu" id="lang-submenu" aria-hidden="true" hidden>
+        <button data-lang="pt">
+          <img src="brasil.png" alt="Português (Brasil)" width="18" height="18" />
+          <span>Português</span>
+        </button>
+        <button data-lang="en">
+          <img src="canada.png" alt="English (Canada)" width="18" height="18" />
+          <span>English</span>
+        </button>
+        <button data-lang="es">
+          <img src="espanha.png" alt="Español (España)" width="18" height="18" />
+          <span>Español</span>
+        </button>
+        <button data-lang="zh">
+          <img src="japan.png" alt="日本語 (Japan)" width="18" height="18" />
+          <span>日本語</span>
+        </button>
+      </div>
+      <ul class="mobile-menu-list">
+        <li><a href="#plantacao" class="menu-item" data-i18n="servicos">PLANTAÇÃO</a></li>
+        <li><a href="#contato" class="menu-item" data-i18n="contate">CONTATE-NOS</a></li>
+      </ul>
+    </nav>
+
+    <!-- Seção Sobre -->
+    <section class="sobre-section" id="sobre" aria-label="Sobre">
+      <div class="sobre-wrap">
+        <div class="sobre-carousel" aria-label="Álbum de fotos" role="region">
+          <div class="sobre-stage" aria-live="polite"></div>
+          <div class="sobre-dots" role="tablist" aria-label="Indicadores"></div>
+        </div>
+        <div class="sobre-texto">
+          <h2 class="sobre-titulo">Sobre</h2>
+          <p class="sobre-paragrafo">Nossa história nasce da terra e do mar, unindo tradição e inovação para cultivar qualidade em cada colheita.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Seção de Plantações -->
+    <section class="plant-section" id="plantacao" aria-label="Visualização de plantações">
+      <div class="plant-hero">
+        <h2 class="plant-title" aria-live="polite">Nossa plantação</h2>
+        <img id="plant-hero-a" class="plant-hero-img is-active" src="plantacao/mapa.png" alt="Mapa de plantação" decoding="async" fetchpriority="high" />
+        <img id="plant-hero-b" class="plant-hero-img" src="plantacao/BARCO.png" alt="Barco próximo à plantação" decoding="async" />
+        <div class="plant-gallery" role="listbox" aria-label="Galeria de plantações">
+          <button class="plant-thumb is-active" role="option" aria-selected="true" aria-label="Mapa de plantação" data-src="plantacao/mapa.png">
+            <img src="plantacao/mapa.png" alt="Miniatura mapa de plantação" width="96" height="64" loading="lazy" />
+          </button>
+          <button class="plant-thumb" role="option" aria-selected="false" aria-label="Barco próximo à plantação" data-src="plantacao/BARCO.png">
+            <img src="plantacao/BARCO.png" alt="Miniatura barco próximo à plantação" width="96" height="64" loading="lazy" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Depoimentos -->
+    <section class="testimonials-section" id="depoimentos" aria-label="Depoimentos de clientes">
+      <div class="test-wrap">
+        <div class="test-texto">
+          <h2 class="test-titulo">Depoimentos</h2>
+          <p class="test-sub">Opiniões reais de quem já confia no nosso trabalho.</p>
+        </div>
+        <div class="test-carousel" aria-label="Carrossel de depoimentos" role="region">
+          <div class="test-stage" aria-live="polite"></div>
+          <div class="test-dots" role="tablist" aria-label="Indicadores"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Contato (Surreal) -->
+    <section class="contact-section" id="contato" aria-label="Contato">
+      <div class="contact-bg" aria-hidden="true"></div>
+      <div class="contact-container">
+        <div class="contact-visual" aria-hidden="true">
+          <div class="coffee3d">
+            <img class="cup-img" src="xicara.png" alt="Xícara de café" loading="lazy" />
+            <span class="warm-glow" aria-hidden="true"></span>
+            <div class="smoke3d">
+              <span class="ribbon r1"></span>
+              <span class="ribbon r2"></span>
+              <span class="ribbon r3"></span>
+              <span class="ribbon r4"></span>
+              <span class="ribbon r5"></span>
+            </div>
+          </div>
+        </div>
+        <form id="contact-form" class="contact-card" novalidate>
+          <header class="contact-head">
+            <h2>Fale conosco</h2>
+            <p>Conte seu objetivo. Respondemos rapidamente.</p>
+          </header>
+          <label class="field floating has-icon">
+            <input type="text" id="contact-nome" name="nome" required placeholder=" " autocomplete="name" aria-describedby="hint-nome err-nome" />
+            <span class="field-label">Nome</span>
+            <svg class="field-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-5 0-8 2.5-8 5v1h16v-1c0-2.5-3-5-8-5Z"/></svg>
+            <small class="field-hint" id="hint-nome">Digite seu nome completo</small>
+            <small class="field-error" id="err-nome" aria-live="polite"></small>
+          </label>
+          <label class="field floating has-icon">
+            <input type="email" id="contact-email" name="email" required placeholder=" " autocomplete="email" aria-describedby="hint-email err-email" />
+            <span class="field-label">Email</span>
+            <svg class="field-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="M3 7l9 7 9-7"/></svg>
+            <small class="field-hint" id="hint-email">Seu email</small>
+            <small class="field-error" id="err-email" aria-live="polite"></small>
+          </label>
+          <label class="field field-full floating">
+            <textarea id="contact-assunto" name="assunto" required placeholder=" " rows="4" aria-describedby="hint-assunto err-assunto"></textarea>
+            <span class="field-label">Assunto</span>
+            <small class="field-hint" id="hint-assunto">Descreva o motivo do contato</small>
+            <small class="field-error" id="err-assunto" aria-live="polite"></small>
+          </label>
+          <div class="contact-actions">
+            <button type="submit" id="contact-submit" class="contact-submit">Enviar via WhatsApp</button>
+            <a class="contact-quick" href="tel:+5516993817699">Ligar agora</a>
+            <span class="contact-feedback" id="contact-feedback" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Modal de Pedido -->
+    <div class="order-modal" id="order-modal" aria-hidden="true" hidden>
+      <div class="order-backdrop" id="order-backdrop"></div>
+      <section class="order-card" role="dialog" aria-modal="true" aria-labelledby="order-title">
+        <div class="order-ornament"></div>
+        <header class="order-header">
+          <h2 id="order-title">Escolha por onde pedir</h2>
+          <button class="order-close" id="order-close" aria-label="Fechar">×</button>
+        </header>
+        <div class="order-options">
+          <a class="order-option whatsapp" href="https://wa.me/" target="_blank" rel="noopener noreferrer" role="button" aria-label="Pedir pelo WhatsApp">
+            <img src="whatsapp.gif" alt="WhatsApp" width="36" height="36" />
+            <span>WhatsApp</span>
+          </a>
+          <a class="order-option mercado" href="https://www.mercadolivre.com.br/" target="_blank" rel="noopener noreferrer" role="button" aria-label="Pedir pelo Mercado Livre">
+            <img src="mercado-livre.png" alt="Mercado Livre" width="36" height="36" />
+            <span>Mercado Livre</span>
+          </a>
+        </div>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
